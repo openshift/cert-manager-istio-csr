@@ -5,6 +5,9 @@ go 1.23.0
 // https://github.com/darccio/mergo/blob/cde9f0ea26cccb1168ee3900cf8ca457bb928c3c/README.md#100
 replace github.com/imdario/mergo => github.com/imdario/mergo v0.3.16
 
+// CVE-2026-116591: klauspost/compress zstd panic on two-block frames
+replace github.com/klauspost/compress => github.com/openshift-sustaining/compress v1.17.11-sec.1
+
 require (
 	github.com/cert-manager/cert-manager v1.17.0-alpha.0
 	github.com/fsnotify/fsnotify v1.8.0
